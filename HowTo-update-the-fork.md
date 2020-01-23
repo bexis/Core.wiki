@@ -8,7 +8,7 @@ Fetch upstream
 `$ git fetch upstream`
 
 Merge local repo with upstream
-`$ git merge upstream/releases/2.13`
+`$ git merge upstream/dev
 
 Push it to our fork
 `$ git push`
